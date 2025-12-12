@@ -41,7 +41,7 @@ $ git clone -b edk2-stable202011 --recurse-submodules https://github.com/tianoco
 $ cp -r HelloSmm/HelloSmm edk2/OvmfPkg
 ```
 
-Open `edk2/OvmfPkg/OvmfPkgIa32X64.dsc` and add a dependency to HelloSmm.inf
+Open `edk2/OvmfPkg/OvmfPkgIa32X64.fdf` and add a dependency to HelloSmm.inf
 ```
   #
   # Variable driver stack (SMM)
@@ -51,7 +51,7 @@ Open `edk2/OvmfPkg/OvmfPkgIa32X64.dsc` and add a dependency to HelloSmm.inf
 ```
 ![](Resources/dsc.png)
 
-Similarly, open `edk2/OvmfPkg/OvmfPkgIa32X64.dsc` and add a a dependency to HelloSmm.inf
+Similarly, open `edk2/OvmfPkg/OvmfPkgIa32X64.fdf` and add a a dependency to HelloSmm.inf
 ```
 #
 # Variable driver stack (SMM)
@@ -131,3 +131,4 @@ References
 
 - Building OVMF - https://github.com/tianocore/edk2/tree/master/OvmfPkg/PlatformCI
 - About mono dependency -https://listman.redhat.com/archives/edk2-devel-archive/2020-August/msg00823.html
+
